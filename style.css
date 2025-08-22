@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+}
+
+body {
+  font-family:'Outfit', sans-serif;
+  font-size: 1rem;
+  letter-spacing: .8px;
+  background-color:  hsl(30, 54%, 90%);
+}
+
+h1,
+h2 {
+  font-family: "Young Serif", serif;
+  font-weight: 400;
+}
+
+header h1 {
+  color: hsl(24, 5%, 18%);
+}
+strong {
+  color: hsl(24, 5%, 18%);
+}
+main {
+  padding: 0 28px;
+}
+
+#container{
+  background-color: hsl(0, 0%, 100%);
+}
+
+header {
+  margin: 32px 0;
+}
+
+header h1 {
+  margin-bottom: 32px;
+}
+
+header p {
+  line-height: 20px;
+  color: hsl(30, 10%, 34%);
+  font-weight: 400;
+}
+
+ul li{
+  padding-left: 16px;
+}
+
+#preparation_time {
+  margin: 32px 0;
+}
+
+blockquote {
+  padding: 12px 32px;
+  background-color: hsl(332, 51%, 32%, .1);
+  border-radius: 24px;
+}
+
+#preparation_time_header {
+  color: hsl(332, 51%, 32%);
+  margin-bottom: 16px;
+}
+
+#preparation_time_details {
+  margin-left: 24px;
+  margin-bottom: 32px;
+  line-height: 32px;
+}
+
+#preparation_time_details ::marker {
+  color: hsl(332, 51%, 32%);
+}
+
+#preparation_time_details li {
+  color: hsl(30, 10%, 34%);
+}
+
+.section_header {
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 16px;
+}
+
+#Ingredients_section {
+  margin: 32px 0;
+}
+
+#Ingredients_section_details {
+  margin-left: 16px;
+  line-height: 32px;
+  color: hsl(30, 10%, 34%);
+}
+
+#Ingredients_section_details ::marker {
+  color: hsl(14, 45%, 36%);
+}
+
+#Instruction_section {
+  margin: 32px 0;
+}
+
+ol {
+  margin-left: 16px;
+  line-height: 32px;
+  color: hsl(30, 10%, 34%);
+}
+
+ol ::marker {
+  font-weight: bold;
+  color: hsl(14, 45%, 36%);
+  margin-right: 60px;
+}
+
+ol li{
+  padding-left: 16px;
+}
+
+
+#nutrient_section p{
+  color: hsl(30, 10%, 34%);
+  margin-bottom: 16px;
+}
+
+table tr{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0px;
+  width: 100%;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+table tr .measurement{
+  text-align: left;
+  font-weight: bold;
+  color: hsl(14, 45%, 36%);
+  width: 45%;
+}
+
+table  {width: 100%;}
+
+@media (width > 900px) {
+  #container{
+    width: 768px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 32px auto;
+    padding: 40px;
+    border-radius: 24px;
+  }
+
+  img{
+    border-radius: 16px;
+  }
+}
